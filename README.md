@@ -98,22 +98,13 @@ Turns video into sign language animations.
 ## 📈 Activity
 
 <div align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=Siriapps&show_icons=true&hide=stars,issues&hide_rank=true&bg_color=000000&title_color=A78BFA&icon_color=A78BFA&text_color=ffffff&border_color=6929C4" height="165"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Siriapps&layout=pie&bg_color=000000&title_color=A78BFA&text_color=ffffff&border_color=6929C4" height="165"/>
-</div>
-
-<div align="center">
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=Siriapps&background=000000&ring=A78BFA&fire=A78BFA&currStreakLabel=A78BFA&sideLabels=ffffff&currStreakNum=ffffff&sideNums=ffffff&dates=ffffff&border=6929C4" height="165"/>
 </div>
-
 <div align="center">
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=Siriapps&bg_color=000000&color=A78BFA&line=A78BFA&point=ffffff&border_color=6929C4" width="100%"/>
 </div>
-
 <br>
-
 <div align="center">
-
-<a href="https://siriapps.github.io">siriapps.github.io</a> &nbsp;·&nbsp; <a href="mailto:siriapps3@gmail.com">siriapps3@gmail.com</a>
+<a href="https://siriapps.github.io">siriapps.github.io</a>  ·  <a href="mailto:siriapps3@gmail.com">siriapps3@gmail.com</a>
 
 </div>
