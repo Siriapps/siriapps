@@ -1,7 +1,7 @@
 <div align="center">
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=A78BFA&center=true&vCenter=true&width=500&height=60&lines=building+ML+systems+that+forecast;chasing+quantum+circuits;shipping+at+hackathon+speed" alt="Typing SVG" />
 <br>
-<img src="https://img.shields.io/badge/STATUS-CS%20SOPHOMORE%20%40%20UTD-6929C4?style=for-the-badge&labelColor=000000"/>
+<img src="https://img.shields.io/badge/STATUS-CS%20&%20Honors%20Collegium%20V-6929C4?style=for-the-badge&labelColor=000000"/>
 <img src="https://img.shields.io/badge/FOCUS-AI%2FML%20%2B%20QUANTUM-3B82F6?style=for-the-badge&labelColor=000000"/>
 <img src="https://img.shields.io/badge/INTERESTS-AGENTS%20%2B%20COMPUTER%20VISION-F5A623?style=for-the-badge&labelColor=000000"/>
 <img src="https://img.shields.io/badge/MODE-SHIPPING-6929C4?style=for-the-badge&labelColor=000000"/>
